@@ -16,6 +16,7 @@ import {
   ChevronRight,
 } from 'lucide-react';
 
+import AudioRecorder from './components/AudioRecorder';
 import './App.css';
 
 function App() {
@@ -110,36 +111,26 @@ function App() {
     </>
   );
 
-  const renderPractice = () => (
-    <section className="welcome-section">
-      <span className="eyebrow">YOUR SPEECH PRACTICE</span>
+  
+const renderPractice = () => (
+  <section className="welcome-section">
+    <span className="eyebrow">YOUR SPEECH PRACTICE</span>
 
-      <h1>
-        Let's practice your
-        <br />
-        <span>voice.</span>
-      </h1>
+    <h1>
+      Let's practice your
+      <br />
+      <span>voice.</span>
+    </h1>
 
-      <p>
-        Your speech recording and AI feedback workspace.
-        Get ready to improve your speaking skills.
-      </p>
+    <p>
+      Your speech recording and AI feedback workspace.
+      Get ready to improve your speaking skills.
+    </p>
 
-      <div className="practice-card">
-        <div className="practice-text">
-          <span className="card-eyebrow">PRACTICE SESSION</span>
-          <h2>Ready to find your voice?</h2>
-          <p>
-            Your recording workspace will be available here.
-          </p>
-        </div>
+    <AudioRecorder />
+  </section>
+);
 
-        <div className="mic-decoration">
-          <Mic size={70} strokeWidth={1.2} />
-        </div>
-      </div>
-    </section>
-  );
 
   const renderProgress = () => (
     <section className="welcome-section">

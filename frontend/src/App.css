@@ -458,3 +458,238 @@
   background: var(--color-background);
   color: var(--color-primary-dark);
 }
+
+/* Audio Recorder */
+.audio-recorder {
+  width: 100%;
+  max-width: 850px;
+  margin-top: 35px;
+  padding: 32px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(57, 51, 66, 0.04);
+}
+
+.recorder-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.recorder-heading h2 {
+  font-family: var(--font-heading);
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+.recorder-heading p,
+.recorder-hint {
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.recorder-mic-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  color: var(--color-primary-dark);
+  background: var(--color-accent);
+  border-radius: 14px;
+}
+
+.recorder-main {
+  text-align: center;
+  padding: 25px 15px;
+  background: var(--color-background);
+  border-radius: 16px;
+}
+
+.recording-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: #f0edf1;
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.recording-indicator.active {
+  background: #fcebed;
+  color: #c34f63;
+}
+
+.recording-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-success);
+}
+
+.recording-indicator.active .recording-dot {
+  background: #d84f65;
+  animation: recordingPulse 1s infinite;
+}
+
+@keyframes recordingPulse {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.recording-timer {
+  margin: 25px 0 10px;
+  font-size: 48px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.recorder-hint {
+  margin-bottom: 25px;
+}
+
+.recorder-controls {
+  display: flex;
+  justify-content: center;
+}
+
+.record-button,
+.stop-button,
+.reset-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.record-button {
+  background: var(--color-primary);
+  color: white;
+}
+
+.record-button:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+.stop-button {
+  background: #c75b6c;
+  color: white;
+}
+
+.stop-button:hover {
+  background: #a94355;
+}
+
+.recorder-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #c34f63;
+  font-size: 12px;
+}
+
+.recording-result {
+  max-width: 500px;
+  margin: 30px auto 0;
+  padding: 20px;
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 13px;
+  text-align: left;
+}
+
+.result-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  color: var(--color-primary-dark);
+}
+
+.result-heading h3 {
+  color: var(--color-text);
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.result-heading p {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.audio-player {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.reset-button {
+  padding: 10px 15px;
+  background: var(--color-accent);
+  color: var(--color-primary-dark);
+}
+
+.reset-button:hover {
+  background: #ddcddd;
+}
+
+@media (max-width: 600px) {
+  .audio-recorder {
+    padding: 20px;
+  }
+
+  .recorder-heading h2 {
+    font-size: 21px;
+  }
+
+  .recording-timer {
+    font-size: 40px;
+  }
+}
+
+.upload-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 24px;
+  border: 1px solid var(--color-primary);
+  border-radius: 10px;
+  background: white;
+  color: var(--color-primary-dark);
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.upload-button:hover:not(:disabled) {
+  background: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.upload-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.recorder-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
